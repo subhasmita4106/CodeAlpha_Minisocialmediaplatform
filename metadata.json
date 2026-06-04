@@ -1,0 +1,6 @@
+{
+  "name": "Connect",
+  "description": "A beautifully crafted social connection platform featuring stories, immersive media feeds, custom created content, notifications, and personalized bento profiles.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
